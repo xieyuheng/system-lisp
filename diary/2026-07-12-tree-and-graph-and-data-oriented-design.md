@@ -20,3 +20,7 @@ tree 作为二维（三角形）数据没法被压缩在一维的同时，
 data-oriented design 是完全没意义的。
 如果经常要按照任意顺序来遍历 node（比如 rendering），
 则 data-oriented design 是有意义的。
+
+data-oriented design 的核心在于理解到对 data 的变换是编程的核心工作。
+在解决不同问题时，要理解所用的 data 的属性与结构，
+而不要盲目遵从某种设计方式。
